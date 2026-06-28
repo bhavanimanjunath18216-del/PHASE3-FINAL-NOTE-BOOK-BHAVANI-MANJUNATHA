@@ -1,0 +1,78 @@
+:root {
+  --bg-deep: #0a0e13;
+  --bg-panel: #11161d;
+  --bg-panel-raised: #161d26;
+  --film: #e7edf2;
+  --film-dim: #9fb0bd;
+  --steel: #5a6b7a;
+  --steel-dim: #34404a;
+  --line: #232c35;
+  --line-bright: #34424f;
+
+  --amber: #ff8a3d;
+  --amber-dim: #4a3522;
+  --green: #4fd897;
+  --green-dim: #1d3a2e;
+
+  --font-display: "Inter", -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", monospace;
+
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 18px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-deep);
+  color: var(--film);
+  font-family: var(--font-display);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-image:
+    radial-gradient(ellipse 1200px 600px at 50% -10%, rgba(255, 138, 61, 0.05), transparent),
+    repeating-linear-gradient(0deg, rgba(255,255,255,0.012) 0px, rgba(255,255,255,0.012) 1px, transparent 1px, transparent 3px);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--amber);
+  color: var(--bg-deep);
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 2px;
+}
